@@ -213,5 +213,6 @@ La aplicación estará disponible en `http://localhost:5173`
 ---
 
 ## 📝 Licencia
-
-MIT
+CC BY 4.0 — Puedes usar y modificar este proyecto siempre 
+que des crédito al autor original.
+Desarrollado por Esteban Geraldo © 2026
